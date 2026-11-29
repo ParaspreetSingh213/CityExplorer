@@ -12,9 +12,25 @@ struct ContentView: View {
 
                 VStack(spacing: 16) {
 
-                    CitySelectionView(viewModel: viewModel)
+                    CitySelectionView(
+                        viewModel: viewModel
+                    )
 
-                    CityWeatherView(viewModel: viewModel)
+                    CityWeatherView(
+                        viewModel: viewModel
+                    )
+
+                    CityMapView(
+                        viewModel: viewModel
+                    )
+
+                    Text("Weather data provided by Open-Meteo")
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
+
+                    Text("Maps and directions provided by Apple MapKit")
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
                 }
                 .padding()
             }
